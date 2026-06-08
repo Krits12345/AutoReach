@@ -1,0 +1,16 @@
+# secrets
+.env
+
+# run artifacts
+runs/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# scratch
+_*.py
+_*.txt
